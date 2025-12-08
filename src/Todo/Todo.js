@@ -36,12 +36,10 @@ function Todo() {
       </div>
 
       <div className="add-list">
-        <div className="tasks">
-          <AddTask
-            addTask={addTask}
-            editingTask={editingIndex !== null ? tasks[editingIndex] : null}
-          />
-        </div>
+        <AddTask
+          addTask={addTask}
+          editingTask={editingIndex !== null ? tasks[editingIndex] : null}
+        />
 
         <div className="tasks">
           {tasks.map((task, index) => (

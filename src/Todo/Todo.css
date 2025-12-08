@@ -1,5 +1,9 @@
 body {
     background-color: #1f1b1b;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
 }
 
 .todo {
@@ -31,7 +35,6 @@ input {
     font-size: larger;
     margin-right: 20px;
     border: 2px solid gray;
-
 }
 
 .add-btn {
@@ -44,14 +47,13 @@ input {
     cursor: pointer;
 }
 
-:hover.add-btn {
+.add-btn:hover {
     background-color: hsl(118, 94%, 43%);
 }
 
 .list-task {
-    display: flex; 
+    display: flex;
     margin: 20px auto;
-
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
@@ -88,7 +90,6 @@ input {
 }
 
 .list-btn2 {
-
     padding: 5px;
     height: 40px;
     margin: 10px;
@@ -97,7 +98,6 @@ input {
     background-color: hsla(0, 73%, 50%, 0.836);
     color: aliceblue;
     border: none;
-
 }
 
 .add-list {
@@ -121,4 +121,70 @@ input {
     margin: 20px auto;
     border-radius: 15px;
     box-shadow: 1px 5px 20px 1px hsla(0, 0%, 95%, 0.753);
+}
+
+
+
+@media (max-width: 1024px) {
+  .app { width: 80%; }
+  .add-list { width: 90%; }
+}
+
+@media (max-width: 768px) {
+
+  .todo { font-size: 38px; }
+
+  input {
+    width: 80%;
+    margin-right: 0;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .add-btn {
+    width: 80%;
+    margin-left: 0;
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .list-task {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-text { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+
+  .todo { font-size: 28px; }
+
+  input {
+    width: 90%;
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .add-btn {
+    width: 90%;
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .app, .add-list {
+    width: 95%;
+  }
+
+  .list-task {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .list-btn1,
+  .list-btn2 {
+    width: 70px;
+    height: 32px;
+    font-size: 12px;
+  }
 }
